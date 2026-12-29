@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 564 234" aria-labelledby="name">
+<title id="name">NIGHTSHIFT</title>
+<defs>
+<linearGradient id="ice" x2="0" y2="1"><stop stop-color="white"/><stop offset=".45" stop-color="#fffaff"/><stop offset=".46" stop-color="#eee3ff"/><stop offset="1" stop-color="#c29aff"/></linearGradient>
+<linearGradient id="fire" x2="0" y2="1"><stop stop-color="#fff375"/><stop offset=".43" stop-color="#ffbe3b"/><stop offset=".44" stop-color="#ff973b"/><stop offset="1" stop-color="#ff4573"/></linearGradient>
+<path id="top" d="M0 94V0h31l34 46V0h30v94H64L30 47v47z M105 94V0h32v94z M165 0h81v23h-66v47h36V57h-21V38h51v56h-81V86h-10v-9h-7V17h7V8h10z M257 0h32v33h33V0h32v94h-32V59h-33v35h-32z M362 0h99v25h-33v69h-33V25h-33z"/>
+<path id="low" d="M18 0h84v23H33v13h54v6h10v8h7v27h-7v9h-10v8H0V70h71V57H18v-6H8v-8H1V17h7V8h10z M114 0h32v33h35V0h32v94h-32V59h-35v35h-32z M224 0h33v94h-33z M268 0h94v23h-62v16h49v23h-49v32h-32z M370 0h100v25h-33v69h-33V25h-34z"/>
+<g id="all"><use href="#top"/><use href="#low" y="104"/></g>
+</defs>
+<g transform="translate(66 7) skewX(-15)">
+<use href="#all" y="13" fill="#210d37" stroke="#180b2c" stroke-width="12"/>
+<use href="#all" fill="#2e0c47" stroke="#1a092d" stroke-width="12"/>
+<use href="#top" y="6" fill="#8651d1"/>
+<use href="#low" y="110" fill="#c81b6b"/>
+<use href="#top" fill="url(#ice)"/>
+<use href="#low" y="104" fill="url(#fire)"/>
+<path d="M-4 32h-27v6h27zm0 14h-17v6h17zm0 14h-11v6h11z" fill="#ece0ff"/>
+<path d="M445 154h45v8h-45zm0 14h63v9h-63zm0 15h86v10h-86z" fill="#ff586c"/>
+</g></svg>

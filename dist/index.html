@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120b22">
+<title>Nightshift — Multiplayer Arcade Racing</title>
+<meta name="description" content="Create a private room and race up to five friends through Neon Bay, or challenge five computer drivers solo.">
+<link rel="icon" href="assets/flag.svg">
+<link rel="preload" as="image" href="assets/bay.png">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<main id="app">
+  <div id="backdrop"></div>
+  <canvas id="track" hidden aria-label="Neon Bay race"></canvas>
+  <header>
+    <button id="profile" title="Edit driver" class="glass"><span id="helmet"></span><span id="driver"></span><i data-icon="edit"></i></button>
+    <div class="tools">
+      <button id="help" class="glass" title="How to play" aria-label="How to play"><i data-icon="pad"></i><span>How to play</span></button>
+      <button id="mute" class="glass square" aria-label="Toggle sound" title="Toggle sound"></button>
+      <button id="expand" class="glass square" aria-label="Toggle fullscreen" title="Toggle fullscreen"><i data-icon="expand"></i></button>
+    </div>
+  </header>
+  <section id="home">
+    <h1><img src="assets/title.svg" alt="Nightshift"></h1>
+    <nav aria-label="Race modes">
+      <button id="create" class="big gold"><i data-icon="plus"></i> Create room</button>
+      <button id="join" class="big lilac"><i data-icon="enter"></i> Join room</button>
+      <button id="solo" class="big dark"><i data-icon="flag"></i> Solo race</button>
+    </nav>
+  </section>
+  <footer><div id="status" role="status"><i data-icon="signal"></i><span>Connecting</span></div>
+    <div id="location"><i data-icon="pin"></i> Neon Bay <em></em> 3 laps</div>
+  </footer>
+  <div id="hud" hidden>
+    <div id="numbers"><div>POS <strong id="position"></strong></div><div>LAP <strong id="lap"></strong></div></div>
+    <div id="timer"></div>
+    <div id="progress"></div>
+    <button id="pause" class="glass square" title="Race menu (Esc)" aria-label="Race menu"><i data-icon="pause"></i></button>
+    <div id="speed"><strong id="km"></strong> KM/H</div>
+    <div id="power"><i data-icon="bolt"></i><div><div id="fuel"></div></div></div>
+    <div id="count"></div>
+    <div id="hints">↑ GAS　 ↓ BRAKE　 ← → STEER　 SPACE BOOST</div>
+    <div id="touch">
+      <div><button data-key="4" aria-label="Steer left"><i data-icon="left"></i></button><button data-key="8" aria-label="Steer right"><i data-icon="right"></i></button></div>
+      <div><button data-key="16" aria-label="Boost"><i data-icon="bolt"></i></button><button data-key="2" aria-label="Brake">STOP</button><button data-key="1" aria-label="Accelerate">GAS</button></div>
+    </div>
+  </div>
+  <section id="lobby" class="overlay" hidden>
+    <div class="panel">
+      <div class="eyebrow">PRIVATE ROOM</div>
+      <h2 id="roomCode"></h2>
+      <button class="small" id="copy"><i data-icon="copy"></i>Copy invite link</button>
+      <div class="meta"><span id="size"></span><span>NEON BAY • 3 LAPS</span></div>
+      <div id="drivers"></div>
+      <p id="waiting"></p>
+      <button id="ready" class="big gold"></button>
+      <button id="exit" class="text">Leave room</button>
+    </div>
+  </section>
+  <dialog id="modal" class="panel" aria-labelledby="heading">
+    <button id="close" class="square glass" aria-label="Close" title="Close"><i data-icon="close"></i></button>
+    <h2 id="heading"></h2>
+    <div id="content"></div>
+  </dialog>
+  <div id="toast" hidden role="status"></div>
+</main>
+<script src="main.js" type="module"></script>
+</body></html>

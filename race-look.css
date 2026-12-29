@@ -1,0 +1,28 @@
+
+/* Nightshift GT. Append this block to the end of dist/ui.css for a cleaner HUD. */
+#track{image-rendering:auto}
+#hud{font-family:Space,sans-serif;font-weight:700;text-shadow:0 2px 10px #050614bb;letter-spacing:.05em}
+#numbers{align-items:center;gap:1.6em;color:#d2d8eb;font-size:clamp(12px,1vw,18px)}
+#numbers>div{display:flex;align-items:baseline;gap:.55em}
+#numbers strong{font:italic 1.75em Russo;color:#fff}
+#position{border-left:3px solid #ffaf5b;padding-left:.5em}
+#timer{font:700 1.35em Space;letter-spacing:.05em;top:3%;font-variant-numeric:tabular-nums}
+#progress{height:3px;background:#ffffff45;top:10%;left:34%;width:32%}
+#progress b{width:9px;height:9px;border-radius:50%}
+#count{font-family:Russo,sans-serif;font-style:italic;text-shadow:0 4px 18px #0a0c28;color:white}
+#speed{font-size:clamp(.85rem,1.05vw,1.4rem);color:#ffc282;letter-spacing:.14em;display:flex;align-items:baseline;gap:.72em}
+#km{font:italic 4.25em Russo;line-height:.9;color:white;letter-spacing:-.045em}
+#power{gap:.75em;color:#7ce8ff}
+#power>div{transform:skewX(-12deg);height:10px;background:#ffffff3d;border:0;box-shadow:none}
+#fuel{background:#8ceeff;box-shadow:0 0 12px #54d4fb66}
+#hints{font-size:clamp(11px,1vw,16px);opacity:.88}
+@media(max-aspect-ratio:4/5){
+  #timer{top:9%}#progress{width:66%;left:17%;top:14%}
+  #speed{font-size:.72rem;right:5%}#km{font-size:3em}
+  #power>div{height:7px}
+}
+@media(max-height:600px) and (orientation:landscape){
+  #timer{font-size:1.12em}#progress{top:12%}
+  #km{font-size:2.7em}#speed{font-size:.74rem}
+  #numbers{gap:1em}#numbers strong{font-size:1.35em}
+}
